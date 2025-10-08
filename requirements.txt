@@ -1,0 +1,7 @@
+pywin32
+schedule
+configparser
+python-dotenv
+pymssql
+certifi
+certifi-win32
